@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Lato:wght@400;700&family=Libre+Baskerville:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --earth: #2D4A1E;
+    --earth-mid: #3D6B2A;
+    --earth-lt: #5A8C3F;
+    --gold: #C8960C;
+    --gold-lt: #F5C842;
+    --gold-pale: #FFF8DC;
+    --sand: #F2EAD3;
+    --cream: #FAFAF5;
+    --sheep: #1565C0;
+    --goat: #6A1B9A;
+    --cattle: #BF360C;
+    --text: #1A1A1A;
+    --text-2: #4A4A4A;
+    --text-3: #888888;
+    --border: #DDD8CC;
+    --rust: #C62828;
+    --rust-lt: #FDECEA;
+
+    --font-display: 'Libre Baskerville', serif;
+    --font-body:    'Lato', sans-serif;
+    --font-mono:    'IBM Plex Mono', monospace;
+  }
+
+  body {
+    @apply bg-cream text-app-text font-body antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+/* Custom scrollbar for better look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border); 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--earth-lt); 
+}
+
+/* Hide number input spinners */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
